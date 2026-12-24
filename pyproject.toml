@@ -1,0 +1,64 @@
+[build-system]
+requires = ["hatchling>=1.18.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "eye-verify-citations"
+version = "0.1.0"
+description = "Zero-dependency CLI and Python library to verify DOIs in BibTeX, Markdown, and text files against Crossref and OpenAlex, flagging retractions and author/year mismatches."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Lewis Muguna", email = "lewis@anagumai.com"},
+]
+keywords = [
+    "citations",
+    "doi",
+    "academic-writing",
+    "bibtex",
+    "research",
+    "open-science",
+    "crossref",
+    "openalex",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Education",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Text Processing :: Markup :: LaTeX",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "build>=1.0",
+]
+
+[project.scripts]
+verify-citations = "eye_verify_citations.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/lewis-hue/eye-verify-citations"
+Repository = "https://github.com/lewis-hue/eye-verify-citations"
+Issues = "https://github.com/lewis-hue/eye-verify-citations/issues"
+"Web Citation Verifier" = "https://app.anagumai.com/free-tools/citation-verifier"
+"BibTeX to APA Converter" = "https://app.anagumai.com/free-tools/bibtex-to-apa-converter"
+"THE EYE Workspace" = "https://app.anagumai.com"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/eye_verify_citations"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

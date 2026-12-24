@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "eye-verify-citations: Zero-Dependency Python CLI for Crossref and OpenAlex Citation Verification"
+message: "If you use this software in academic manuscripts or citation audits, please cite it using the metadata below."
+type: software
+version: "0.1.0"
+date-released: "2026-12-24"
+license: MIT
+authors:
+  - family-names: Muguna
+    given-names: Lewis
+    affiliation: Anagum AI
+repository-code: "https://github.com/lewis-hue/eye-verify-citations"
+url: "https://app.anagumai.com/free-tools/citation-verifier"
+keywords:
+  - citations
+  - doi
+  - bibtex
+  - crossref
+  - openalex
+  - academic-writing
+  - research-integrity
