@@ -102,3 +102,5 @@ pytest -q
 ## License
 
 [MIT](./LICENSE)
+
+[![Listed on NBOTS.com](https://nbots.com/badge.svg)](https://nbots.com/bot/the-eye)
